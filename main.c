@@ -1,27 +1,3 @@
-/*
-DOCUMENTATION
-
-NAME         :Rajkamal V
-ID           :26012_111
-START DATE   :01/10/2026
-END DATE     :18/10/2026
-
-SAMPLE INPUT :
-./a.out -v sample.mp3
-
-SAMPLE OUTPUT:
----------------------------------------------
-               MP3 TAG DETAILS 
----------------------------------------------
-                               VERSION : 2.3
-TITLE   : Rolex_theme
-ARTIST  : Anirudh_Ravichandran
-ALBUM   : Vikram
-YEAR    : 2022
-GENRE   : Mass
-COMMENT : engtamil
----------------------------------------------
-*/
 #include "main.h"
 #include "id3_reader.h"
 #include "id3_writer.h"

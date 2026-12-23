@@ -4,7 +4,7 @@ mp3tagreader
 *.o
 
 # Temporary and generated files
-temp.mp3
+sample.mp3
 output.txt
 result.txt
 
